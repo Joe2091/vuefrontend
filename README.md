@@ -274,7 +274,8 @@ and API keys in the backend.
 ## Good to know
 
 - TypeScript stays on version 6 until the linter, `typescript-eslint`, supports version 7.
-- `package.json` has an `overrides` entry because `openapi-typescript` only lists TypeScript 5,
-  though it works with 6. Remove the entry once it lists 6.
+- `package.json` has two `overrides` entries. `openapi-typescript` only lists TypeScript 5, though
+  it works with 6. `js-beautify`, part of the test tools, asks for versions with known security
+  problems. Remove each entry once the package no longer needs it.
 - `src/main.ts` uses Vue Router's `scrollBehavior`, which is marked as deprecated. Its replacement
   is still experimental, so switch once that is final.
