@@ -1,0 +1,12 @@
+{
+  "extends": "./tsconfig.base.json",
+  "compilerOptions": {
+    "lib": ["ES2023", "DOM", "DOM.Iterable"],
+    // Leaves out Node.js types, so using `process` or `fs` in the browser is an error.
+    "types": ["vite/client", "vuetify", "@testing-library/jest-dom"],
+    "tsBuildInfoFile": "./node_modules/.tmp/tsconfig.app.tsbuildinfo"
+  },
+  // Makes a misspelled component in a template an error.
+  "vueCompilerOptions": { "checkUnknownComponents": true },
+  "include": ["src", "tests"]
+}
